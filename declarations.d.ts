@@ -1,0 +1,10 @@
+declare module 'react-native-vector-icons/Entypo';
+declare module 'react-native-vector-icons/MaterialIcons';
+declare module 'react-native-vector-icons/MaterialCommunityIcons';
+declare module 'react-native-vector-icons';
+declare module 'react-native-send-intent';
+declare module 'react-native-sqlite-storage';
+declare module '@react-navigation/native';
+declare module '@react-navigation/native-stack';
+declare module 'react-native-maps';
+declare module 'react-native-sms';
